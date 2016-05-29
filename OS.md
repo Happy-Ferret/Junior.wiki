@@ -1,2 +1,3 @@
-# junior().OS
+|junior().OS.restart()|
+|---|---|---|
 ***
