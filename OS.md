@@ -1,3 +1,4 @@
-|junior().OS.restart()|
-|---|---|---|
-***
+|FUNCTION | PARAMETERS | USE CASE |
+|--:|:-:|--:|
+|**_junior().OS.restart()_**| _N/A_ |  Hard reset entire machine. 
+|**_junior().OS.shutdown()_**| _N/A_ | Shut down entire machine.
